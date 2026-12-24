@@ -157,12 +157,23 @@
         <div class="skill"><h3>Threat Intelligence</h3><div class="tags"><span class="t">MISP</span><span class="t">MITRE ATT&amp;CK</span><span class="t">YARA rules</span><span class="t">VirusTotal</span><span class="t">WHOIS</span></div></div>
         <div class="skill"><h3>Malware Triage</h3><div class="tags"><span class="t">SHA-256 hashing</span><span class="t">Static analysis</span><span class="t">Source inspection</span><span class="t">CyberChef</span></div></div>
         <div class="skill"><h3>Systems &amp; Tooling</h3><div class="tags"><span class="t">Windows</span><span class="t">Linux</span><span class="t">PowerShell</span><span class="t">Browser DevTools</span></div></div>
-        <div class="skill"><h3>Defensive Concepts</h3><div class="tags"><span class="t">Incident response</span><span class="t">Threat containment</span><span class="t">IOC blocking</span></div></div>
+        <div class="skill"><h3>Digital Forensics</h3><div class="tags"><span class="t">File carving (Scalpel)</span><span class="t">Metadata analysis (ExifTool)</span><span class="t">Disk image hashing</span><span class="t">Order of volatility</span></div></div>
+        <div class="skill"><h3>Automation</h3><div class="tags"><span class="t">Python</span><span class="t">GitHub Actions</span><span class="t">RSS / JSON feed ingestion</span><span class="t">CISA KEV</span></div></div>
+        <div class="skill"><h3>Defensive Concepts</h3><div class="tags"><span class="t">Incident response</span><span class="t">Threat containment</span><span class="t">IOC blocking</span><span class="t">Risk-based vuln prioritization</span></div></div>
       </div>
     </section>
 
     <section>
       <div class="sec-label">Hands-On Projects</div>
+      <div class="proj">
+        <div class="top"><h3>CyberCenter — Live Threat Intelligence Dashboard</h3><a class="repo" href="https://cyberguyant.github.io/cybercenter/" target="_blank" rel="noopener">↗ live dashboard</a></div>
+        <ul>
+          <li>Built an auto-updating dashboard that ingests the CISA KEV catalog and five security news feeds every 3 hours with Python and GitHub Actions.</li>
+          <li>Ranks every alert into four severity tiers using risk-based prioritization: confirmed exploitation outranks theoretical severity.</li>
+          <li>Translates security jargon into plain English and pops up breaking alerts with synthesized alert sounds. <a href="https://github.com/CyberGuyAnt/cybercenter" target="_blank" rel="noopener">Source code</a>.</li>
+        </ul>
+        <div class="attck"><span class="m">Threat Intel</span><span class="m">CISA KEV</span><span class="m">Automation</span></div>
+      </div>
       <div class="proj">
         <div class="top"><h3>HTML Phishing Attachment Analysis</h3><a class="repo" href="https://github.com/CyberGuyAnt/html-phishing-analysis" target="_blank" rel="noopener">↗ /html-phishing-analysis</a></div>
         <ul>
@@ -214,7 +225,7 @@
           <h3>Certifications</h3>
           <ul>
             <li><b>CompTIA Security+ (SY0-701)</b> — <span class="mono" style="color:var(--muted)">studying</span></li>
-            <li><b>Blue Team Level 1 (BTL1)</b> — <span class="mono" style="color:var(--muted)">in progress</span></li>
+            <li><b>Blue Team Level 1 (BTL1)</b> — <span class="mono" style="color:var(--muted)">in progress · Threat Intelligence complete · Digital Forensics underway</span></li>
             <li>Ongoing SOC &amp; blue-team labs on GitHub</li>
           </ul>
         </div>
@@ -271,10 +282,10 @@
   var CMDS={
     help:function(){out("Available commands:");out("  <span class='cmd'>about</span>       who I am","dim");out("  <span class='cmd'>skills</span>      technical skills","dim");out("  <span class='cmd'>projects</span>    hands-on labs (with links)","dim");out("  <span class='cmd'>experience</span>  work history","dim");out("  <span class='cmd'>education</span>   degree & certifications","dim");out("  <span class='cmd'>contact</span>     how to reach me","dim");out("  <span class='cmd'>clear</span>       clear the screen","dim");},
     about:function(){out("Aspiring SOC analyst moving into defensive security. I learn by building — every lab becomes a documented project. Studying Security+ and BTL1 while earning a B.S. in Cybersecurity, with a record of accuracy and reliability from high-volume overnight operations at Amazon.");},
-    skills:function(){out("<span class='dim'>Threat analysis:</span>  phishing & email analysis, IOC extraction, URL/domain analysis");out("<span class='dim'>Threat intel:</span>     MISP, MITRE ATT&CK, YARA, VirusTotal, WHOIS");out("<span class='dim'>Malware triage:</span>   SHA-256, static analysis, source inspection, CyberChef");out("<span class='dim'>Systems:</span>          Windows, Linux, PowerShell, browser DevTools");},
-    projects:function(){out("[1] HTML Phishing Attachment Analysis");out("    Triaged a credential-harvesting HTML attachment, decoded the payload, extracted IOCs, mapped to ATT&CK.");out("    <a href='https://github.com/CyberGuyAnt/html-phishing-analysis' target='_blank' rel='noopener'>github.com/CyberGuyAnt/html-phishing-analysis</a>");out(" ");out("[2] Threat Intelligence Investigation in MISP");out("    Pivoted intel on Turla / Lorenz / Babuk, mapped ATT&CK via galaxies, read YARA, correlated public reports.");out("    <a href='https://github.com/CyberGuyAnt/misp-threat-intel-lab' target='_blank' rel='noopener'>github.com/CyberGuyAnt/misp-threat-intel-lab</a>");},
+    skills:function(){out("<span class='dim'>Threat analysis:</span>  phishing & email analysis, IOC extraction, URL/domain analysis");out("<span class='dim'>Threat intel:</span>     MISP, MITRE ATT&CK, YARA, VirusTotal, WHOIS");out("<span class='dim'>Malware triage:</span>   SHA-256, static analysis, source inspection, CyberChef");out("<span class='dim'>Forensics:</span>        file carving (Scalpel), ExifTool metadata, disk image hashing");out("<span class='dim'>Automation:</span>       Python, GitHub Actions, threat feed ingestion (CISA KEV)");out("<span class='dim'>Systems:</span>          Windows, Linux, PowerShell, browser DevTools");},
+    projects:function(){out("[1] CyberCenter: Live Threat Intelligence Dashboard");out("    Ingests CISA KEV + 5 news feeds every 3h, tiers alerts by risk, explains jargon in plain English.");out("    <a href='https://cyberguyant.github.io/cybercenter/' target='_blank' rel='noopener'>cyberguyant.github.io/cybercenter</a>");out(" ");out("[2] HTML Phishing Attachment Analysis");out("    Triaged a credential-harvesting HTML attachment, decoded the payload, extracted IOCs, mapped to ATT&CK.");out("    <a href='https://github.com/CyberGuyAnt/html-phishing-analysis' target='_blank' rel='noopener'>github.com/CyberGuyAnt/html-phishing-analysis</a>");out(" ");out("[3] Threat Intelligence Investigation in MISP");out("    Pivoted intel on Turla / Lorenz / Babuk, mapped ATT&CK via galaxies, read YARA, correlated public reports.");out("    <a href='https://github.com/CyberGuyAnt/misp-threat-intel-lab' target='_blank' rel='noopener'>github.com/CyberGuyAnt/misp-threat-intel-lab</a>");},
     experience:function(){out("<span class='dim'>Amazon</span> — Fulfillment Associate (Overnight) · Jul 2024 – Present");out("   90%+ accuracy across five process paths, zero write-ups, recognized for reliability.");out(" ");out("<span class='dim'>HCLTech</span> — IT Apprentice · Jul 2023 – 2024");out("   Foundations in hardware, software, networking, and IT support.");},
-    education:function(){out("B.S. in Cybersecurity — Southern New Hampshire University (in progress)");out("CompTIA Security+ (SY0-701) — studying");out("Blue Team Level 1 (BTL1) — in progress");},
+    education:function(){out("B.S. in Cybersecurity — Southern New Hampshire University (in progress)");out("CompTIA Security+ (SY0-701) — studying");out("Blue Team Level 1 (BTL1) — in progress (Threat Intelligence complete, Digital Forensics underway)");},
     contact:function(){out("email:    <a href='mailto:anthonyjjobs@gmail.com'>anthonyjjobs@gmail.com</a>");out("phone:    469-212-3843");out("github:   <a href='https://github.com/CyberGuyAnt' target='_blank' rel='noopener'>github.com/CyberGuyAnt</a>");out("linkedin: <a href='https://www.linkedin.com/in/anthony-collier-34188644b' target='_blank' rel='noopener'>anthony-collier</a>");},
     clear:function(){screen.innerHTML="";},
     whoami:function(){CMDS.about();}
